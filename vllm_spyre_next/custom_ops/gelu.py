@@ -101,5 +101,5 @@ def register():
         fake_impl=_fake_impl,
     )
     logger.info("Registered custom op: SpyreGELU")
-(dt-inductor) [dilip@dilip-spyre-dev-pf custom_ops]$ 
+
 
